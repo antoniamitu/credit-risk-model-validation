@@ -1,5 +1,7 @@
 # Credit Risk Model Validation
 
+[![CI](https://github.com/antoniamitu/credit-risk-model-validation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/antoniamitu/credit-risk-model-validation/actions/workflows/ci.yml)
+
 *A comparative backtest of 12-month probability of default (PD) forecasts*
 
 **Can a credit risk model rank borrowers correctly while getting their probabilities of default wrong?**
@@ -19,11 +21,11 @@ Each scenario starts with 9 800 performing borrowers. The results below come fro
 | ROC AUC | 0.837 | 0.837 | 0.828 |
 | Observed / expected defaults | 394 / 405.9 | 394 / 92.1 | 464 / 456.0 |
 | O/E ratio | 0.97 | 4.28 | 1.02 |
-| Calibration slope (95% bootstrap CI) | 0.96 (0.89–1.05) | 0.63 (0.58–0.68) | 0.99 (0.92–1.08) |
+| Calibration slope (95% bootstrap CI) | 0.96 (0.89-1.05) | 0.63 (0.58-0.68) | 0.99 (0.92-1.08) |
 | Final rating PSI (23 months after reference) | 0.071 | 0.071 | 0.551 |
 | Downgraded within 12 months (observed survivors) | 22.52% | 22.52% | 54.35% |
 
-- **Miscalibration:** Baseline and Miscalibrated rank borrowers identically (AUC 0.837), but the miscalibrated model expects 92.1 defaults against 394 observed. The observed count is more than four times the expected count. The estimated calibration slope of 0.63 (95% bootstrap CI 0.58–0.68) is close to the imposed value of 0.65, which falls within the interval.
+- **Miscalibration:** Baseline and Miscalibrated rank borrowers identically (AUC 0.837), but the miscalibrated model expects 92.1 defaults against 394 observed. The observed count is more than four times the expected count. The estimated calibration slope of 0.63 (95% bootstrap CI 0.58-0.68) is close to the imposed value of 0.65, which falls within the interval.
 - **Portfolio drift:** the share of downgrades among observed survivors more than doubles, from 22.52% in Baseline to 54.35% in Drift. The final PSI reaches 0.551. Expected and observed defaults remain close (456 versus 464) because the PDs reflect the new transition dynamics. Even so, monthly AUC falls from 0.828 in January to 0.806 in December 2023.
 
 Checking AUC alone would miss the PD underprediction. Checking aggregate calibration alone would miss the shift in the Drift portfolio.
