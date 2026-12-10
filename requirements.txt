@@ -1,0 +1,17 @@
+# Tested with Python 3.12.11
+
+# Core scientific dependencies
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+
+# Notebook environment
+notebook==7.6.6
+ipykernel==7.4.0
+nbformat==5.11.1
+
+# Testing and code quality
+pytest==9.2.0
+black==26.12.0

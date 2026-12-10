@@ -1,0 +1,51 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.idea/
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Code formatting cache
+.cache/
+
+# Generated datasets
+data/*.csv
+data/*.CSV
+data/*.xlsx
+data/*.xls
+data/*.parquet
+
+# Private source materials
+sample_data*
+private/
+confidential/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
