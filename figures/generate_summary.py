@@ -44,7 +44,7 @@ def main():
             "font.size": 11,
             "axes.spines.top": False,
             "axes.spines.right": False,
-            "axes.titleweight": "semibold",
+            "axes.titleweight": "bold",
             "axes.grid": True,
             "axes.axisbelow": True,
             "grid.alpha": 0.18,

@@ -227,7 +227,7 @@ def apply_reporting_anomalies(clean_panel, rng):
 
 
 def check_reporting_anomalies(clean_panel, panel, event_truth, name):
-    """Check the original notebook's detection rules against known events."""
+    """Check the validation module's detection rules against known events."""
     reporting = panel["snapshot_date"]
     default = panel["recorded_default_date"]
     months_to_default = (

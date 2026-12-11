@@ -134,7 +134,8 @@ def classification_diagnostics(
     None indicates that no useful KS cutoff was found; diagnostics are then
     unavailable rather than evaluated at an artificial infinite threshold.
     For a finite cutoff, zero precision and F1 are used when undefined due
-    to the absence of predicted positives, following the original convention.
+    to the absence of predicted positives, following scikit-learn's
+    zero_division=0 convention.
     """
     y, scores = _validate_inputs(y_true, predicted_pd)
     if cutoff is None:

@@ -37,6 +37,12 @@ def validate_panel(data: pd.DataFrame) -> pd.DataFrame:
     The contract is a monthly, month-end panel with a 12-snapshot outcome
     horizon and strictly interior PDs. Observations must be consecutive
     within each borrower history. Missing default dates are permitted.
+    Default is assumed to be an absorbing state. An identified default
+    row, including a terminal rollover, must be the borrower's final
+    observation. This assumption is not enforced by the validator.
+    Post-default observations and returns to performing status are
+    outside the supported scope.
+
     The input is not modified.
     """
     if data.columns.tolist() != EXPECTED_COLUMNS:

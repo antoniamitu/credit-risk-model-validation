@@ -30,7 +30,7 @@ data/*.xlsx
 data/*.xls
 data/*.parquet
 
-# Private source materials
+# Local data and sensitive files
 sample_data*
 private/
 confidential/
